@@ -1,0 +1,55 @@
+# ---- Dataset ----
+geo_id: "GSE64810"
+count_file: "GSE64810_mlhd_DESeq2_norm_counts_adjust.txt"
+series_matrix: "GSE64810_series_matrix.txt"      # NULL = auto-download
+
+# ---- Grouping ----
+
+# pData 中有关分组的列名（支持正则匹配）
+group_field: "characteristics_ch1.1"
+
+# label_map: "原始标签" : "你想用的标签"
+label_map: 
+  "diagnosis: Neurologically normal": "Control"
+  "diagnosis: Huntington's Disease": "HD"
+# 手动 fallback（仅当 group_field ）
+group_manual: NULL
+
+# ---- Gene ID ----
+
+# 输入 ID 类型（ENSEMBL, SYMBOL, ENTREZID）
+input_id_type: "ENSEMBL"
+# 目标 ID 类型（用于下游 GO/KEGG 等）
+target_id_types: "SYMBOL"
+# 物种注释包
+org_db: "org.Hs.eg.db"
+# 是否剥离 ENSEMBL 版本号 (ENSG00000141510.11 → ENSG00000141510)
+strip_ensembl_version: true
+
+# ---- QC ----
+qc:
+  enabled: true               # 是否做qc
+  min_lib_size: NULL          # 最低 library size
+  max_lib_size: NULL          # 最高 library size（NULL = 不限）
+  outlier_sd_threshold: 3     # PCA 上超过 N 个 SD 标记为 outlier
+  correlation_method: "spearman"
+
+# ---- DE Analysis ----
+de:
+  method: "edgeR_QLF"          # edgeR_QLF / edgeR_LRT / DESeq2
+  contrast: "HD - Control"          #
+  filter_method: "filterByExpr"
+  norm_method: "TMM"
+  pvalue_cutoff: 0.05
+  fdr_cutoff: 0.05
+  logfc_cutoff: 0              # 0 = 不限制方向
+  top_n: 1000
+  prior_count: 1
+
+# ---- Output ----
+output:
+  formats: ["rda", "csv"]     # 输出格式
+  prefix: NULL                 # NULL = 自动用 geo_id
+
+# ---- Reproducibility ----
+seed: 42

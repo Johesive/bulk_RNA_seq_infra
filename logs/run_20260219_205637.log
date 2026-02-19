@@ -1,0 +1,30 @@
+[INFO] GEO ID: GSE64810 
+[INFO] Seed: 42 
+[INFO] ========== Pipeline START ========== 
+[INFO] Count matrix found (checkpoint hit), skipping download. 
+[INFO] Count matrix loaded: 28087 genes x 69 samples 
+[INFO] pData checkpoint found, loading cached version. 
+[INFO] Alignment strategy 2a: exact match on pData column 'title'. 
+[INFO] Alignment check — first 3 samples: count=[C_0002, C_0003, C_0004], pdata=[GSM1580869, GSM1580870, GSM1580871] 
+[INFO] Group auto-parsed from column 'characteristics_ch1.1': Control, HD 
+[INFO] Final grouping: Control=49, HD=20 
+[INFO] Starting gene ID standardization: 28087 genes 
+[INFO] Stripped ENSEMBL version from 28087 IDs 
+[INFO] Mapped to SYMBOL: 20811 / 28087 (74.1%) 
+[INFO] Gene ID standardization complete: 28087 genes retained 
+[INFO] Saved: qc_library_sizes.pdf 
+[WARN] WARNING: PCA outlier on PC1 (>3 SD): C_0009 
+[WARN] WARNING: PCA outlier on PC2 (>3 SD): H_0001 
+[INFO] Saved: qc_pca.pdf 
+[INFO] Saved: qc_sample_correlation.pdf 
+[INFO] Gene filtering: 28087 → 20799 (removed 7288 low-expression genes) 
+[WARN] Total flagged samples: C_0009, H_0001 
+[INFO] Review QC plots before proceeding. Flagged samples are NOT auto-removed. 
+[INFO] After filtering: 20799 genes 
+[INFO] Contrast: HD - Control 
+[INFO] Method: edgeR quasi-likelihood F-test 
+[INFO] DE complete: 20799 genes tested 
+[INFO] Significant: 5044 (up: 2244, down: 2800) 
+[INFO] ========== Pipeline COMPLETE ========== 
+[INFO] Results in: results/ 
+[INFO] Figures in: figures/ 

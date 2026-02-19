@@ -1,0 +1,46 @@
+[INFO] 2026-02-19 15:16:49.263458 | Session info snapshot: 
+[INFO] 2026-02-19 15:16:49.282277 | Config loaded from: config.yaml 
+[INFO] 2026-02-19 15:16:49.282428 | GEO ID: GSE64810 
+[INFO] 2026-02-19 15:16:49.282502 | Seed: 42 
+[INFO] 2026-02-19 15:16:49.28257 | ========== Pipeline START ========== 
+[INFO] 2026-02-19 15:16:49.294414 | Count matrix found (checkpoint hit), skipping download. 
+[INFO] 2026-02-19 15:16:49.699312 | Count matrix loaded: 28087 genes x 69 samples 
+[INFO] 2026-02-19 15:16:49.699643 | pData checkpoint found, loading cached version. 
+[INFO] 2026-02-19 15:16:49.714643 | Alignment strategy 2a: exact match on pData column 'title'. 
+[INFO] 2026-02-19 15:16:49.714828 | Alignment check — first 3 samples: count=[C_0002, C_0003, C_0004], pdata=[GSM1580869, GSM1580870, GSM1580871] 
+[INFO] 2026-02-19 15:16:49.724888 | Group auto-parsed from column 'characteristics_ch1.1': Control, HD 
+[INFO] 2026-02-19 15:16:49.725188 | Final grouping: Control=49, HD=20 
+[INFO] 2026-02-19 15:16:49.73687 | Starting gene ID standardization: 28087 genes 
+[INFO] 2026-02-19 15:16:49.74474 | Stripped ENSEMBL version from 28087 IDs 
+[INFO] 2026-02-19 15:16:49.879699 | Mapped to SYMBOL: 20811 / 28087 (74.1%) 
+[INFO] 2026-02-19 15:16:49.88 | Gene ID standardization complete: 28087 genes retained 
+[INFO] 2026-02-19 15:16:49.957949 | Saved: qc_library_sizes.pdf 
+[WARN] 2026-02-19 15:16:51.181097 | WARNING: PCA outlier on PC1 (>3 SD): C_0009 
+[WARN] 2026-02-19 15:16:51.181447 | WARNING: PCA outlier on PC2 (>3 SD): H_0001 
+[INFO] 2026-02-19 15:16:51.55327 | Saved: qc_pca.pdf 
+[INFO] 2026-02-19 15:16:51.836454 | Saved: qc_sample_correlation.pdf 
+[INFO] 2026-02-19 15:16:51.85393 | Gene filtering: 28087 → 20799 (removed 7288 low-expression genes) 
+[WARN] 2026-02-19 15:16:51.854157 | ⚠ Total flagged samples: C_0009, H_0001 
+[INFO] 2026-02-19 15:16:51.854317 | Review QC plots before proceeding. Flagged samples are NOT auto-removed. 
+[INFO] 2026-02-19 15:16:53.013445 | After filtering: 20799 genes 
+[INFO] 2026-02-19 15:16:53.014038 | Contrast: HD - Control 
+[INFO] 2026-02-19 15:16:55.522038 | Method: edgeR quasi-likelihood F-test 
+[INFO] 2026-02-19 15:16:55.575021 | DE complete: 20799 genes tested 
+[INFO] 2026-02-19 15:16:55.603915 | Significant: 5044 (up: 2244, down: 2800) 
+[INFO] 2026-02-19 15:16:55.639329 | Exported: GSE64810_de_all.rda 
+[INFO] 2026-02-19 15:16:55.684553 | Exported: GSE64810_de_all.csv 
+[INFO] 2026-02-19 15:16:55.688254 | Exported: GSE64810_de_up.rda 
+[INFO] 2026-02-19 15:16:55.693557 | Exported: GSE64810_de_up.csv 
+[INFO] 2026-02-19 15:16:55.698154 | Exported: GSE64810_de_down.rda 
+[INFO] 2026-02-19 15:16:55.704674 | Exported: GSE64810_de_down.csv 
+[INFO] 2026-02-19 15:16:55.70668 | Exported: GSE64810_de_up_top1000.rda 
+[INFO] 2026-02-19 15:16:55.709213 | Exported: GSE64810_de_up_top1000.csv 
+[INFO] 2026-02-19 15:16:55.709479 | Exported: GSE64810_expr_matrix.rda 
+[INFO] 2026-02-19 15:16:55.709718 | Exported: GSE64810_expr_matrix.csv 
+[INFO] 2026-02-19 15:16:55.8978 | Exported DGE object: GSE64810_dge.rda 
+[INFO] 2026-02-19 15:16:55.916384 | Exported: GSE64810_gene_id_map.rda 
+[INFO] 2026-02-19 15:16:55.925783 | Exported: GSE64810_gene_id_map.csv 
+[INFO] 2026-02-19 15:16:55.92611 | Exported run parameters to logs/ 
+[INFO] 2026-02-19 15:16:55.926187 | ========== Pipeline COMPLETE ========== 
+[INFO] 2026-02-19 15:16:55.926249 | Results in: results/ 
+[INFO] 2026-02-19 15:16:55.926311 | Figures in: figures/ 

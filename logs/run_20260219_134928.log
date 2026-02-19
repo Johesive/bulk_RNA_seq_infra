@@ -1,0 +1,6 @@
+[INFO] 2026-02-19 13:49:28.484184 | Session info snapshot: 
+[INFO] 2026-02-19 13:49:28.552237 | Config loaded from: config.yaml 
+[INFO] 2026-02-19 13:49:28.552449 | GEO ID: GSE159699 
+[INFO] 2026-02-19 13:49:28.552549 | Seed: 42 
+[INFO] 2026-02-19 13:49:28.552625 | ========== Pipeline START ========== 
+[INFO] 2026-02-19 13:49:28.561361 | Count matrix not found locally. Please place it in data/raw/. 

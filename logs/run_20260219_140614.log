@@ -1,0 +1,11 @@
+[INFO] 2026-02-19 14:06:14.94993 | Session info snapshot: 
+[INFO] 2026-02-19 14:06:14.984663 | Config loaded from: config.yaml 
+[INFO] 2026-02-19 14:06:14.984894 | GEO ID: GSE159699 
+[INFO] 2026-02-19 14:06:14.984996 | Seed: 42 
+[INFO] 2026-02-19 14:06:14.985437 | ========== Pipeline START ========== 
+[INFO] 2026-02-19 14:06:15.000884 | Count matrix found (checkpoint hit), skipping download. 
+[INFO] 2026-02-19 14:06:15.41667 | Count matrix loaded: 27130 genes x 30 samples 
+[INFO] 2026-02-19 14:06:15.416926 | pData checkpoint found, loading cached version. 
+[INFO] 2026-02-19 14:06:15.417856 | Added group column: AD, WT 
+[INFO] 2026-02-19 14:06:15.426894 | Group auto-parsed from column 'group': AD, WT 
+[INFO] 2026-02-19 14:06:15.427179 | Final grouping: AD=12, WT=18 

@@ -1,0 +1,13 @@
+timestamp: 1.7715058e+09
+geo_id: GSE64810
+de_method: edgeR_QLF
+norm_method: TMM
+contrast: HD - Control
+fdr_cutoff: 0.05
+logfc_cutoff: 0
+n_samples: 69
+n_genes_input: 28087
+n_genes_tested: 20799
+n_sig: 5044
+r_version: R version 4.5.1 (2025-06-13)
+seed: 42

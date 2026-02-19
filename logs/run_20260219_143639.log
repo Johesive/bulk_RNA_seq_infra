@@ -1,0 +1,8 @@
+[INFO] 2026-02-19 14:36:39.039785 | Session info snapshot: 
+[INFO] 2026-02-19 14:36:39.073601 | Config loaded from: config.yaml 
+[INFO] 2026-02-19 14:36:39.074105 | GEO ID: GSE159699 
+[INFO] 2026-02-19 14:36:39.074329 | Seed: 42 
+[INFO] 2026-02-19 14:36:39.074617 | ========== Pipeline START ========== 
+[INFO] 2026-02-19 14:36:39.095247 | Count matrix found (checkpoint hit), skipping download. 
+[INFO] 2026-02-19 14:36:39.177764 | Count matrix loaded: 27130 genes x 30 samples 
+[INFO] 2026-02-19 14:36:39.17809 | pData checkpoint found, loading cached version. 

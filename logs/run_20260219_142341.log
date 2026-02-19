@@ -1,0 +1,42 @@
+[INFO] 2026-02-19 14:23:41.842113 | Session info snapshot: 
+[INFO] 2026-02-19 14:23:41.876306 | Config loaded from: config.yaml 
+[INFO] 2026-02-19 14:23:41.876519 | GEO ID: GSE159699 
+[INFO] 2026-02-19 14:23:41.876623 | Seed: 42 
+[INFO] 2026-02-19 14:23:41.876712 | ========== Pipeline START ========== 
+[INFO] 2026-02-19 14:23:41.901025 | Count matrix found (checkpoint hit), skipping download. 
+[INFO] 2026-02-19 14:23:41.995827 | Count matrix loaded: 27130 genes x 30 samples 
+[INFO] 2026-02-19 14:23:41.996218 | pData checkpoint found, loading cached version. 
+[INFO] 2026-02-19 14:23:41.997472 | Added group column: AD, WT 
+[INFO] 2026-02-19 14:23:42.019804 | Group auto-parsed from column 'group': AD, WT 
+[INFO] 2026-02-19 14:23:42.02025 | Final grouping: AD=12, WT=18 
+[INFO] 2026-02-19 14:23:42.045076 | Starting gene ID standardization: 27130 genes 
+[INFO] 2026-02-19 14:23:42.04579 | Gene ID standardization complete: 27130 genes retained 
+[INFO] 2026-02-19 14:23:42.186357 | Saved: qc_library_sizes.pdf 
+[WARN] 2026-02-19 14:23:42.186561 | WARNING: 29 samples below min library size: 21-1A-AD, 20-1T-AD, 23-2A-AD, 22-2T-AD, 26-3A-AD, 24-3T-AD, 25-5T-AD, 29-6T-AD, 31-7T-AD, 28-8T-AD, 30-9T-AD, 18-10A-Old, 11-10T-Old, 19-11A-Old, 13-11T-Old, 15-13T-Old, 16-14T-Old, 12-6A-Old, 14-7A-Old, 10-8A-Old, 17-9A-Old, 2-12A-Young, 4-13A-Young, 6-14A-Young, 8-15A-Young, 9-16A-Young, 3-17T-Young, 5-18T-Young, 7-19T-Young 
+[INFO] 2026-02-19 14:23:43.026156 | Saved: qc_pca.pdf 
+[INFO] 2026-02-19 14:23:43.138865 | Saved: qc_sample_correlation.pdf 
+[INFO] 2026-02-19 14:23:43.142197 | Gene filtering: 27130 → 17832 (removed 9298 low-expression genes) 
+[WARN] 2026-02-19 14:23:43.142343 | ⚠ Total flagged samples: 21-1A-AD, 20-1T-AD, 23-2A-AD, 22-2T-AD, 26-3A-AD, 24-3T-AD, 25-5T-AD, 29-6T-AD, 31-7T-AD, 28-8T-AD, 30-9T-AD, 18-10A-Old, 11-10T-Old, 19-11A-Old, 13-11T-Old, 15-13T-Old, 16-14T-Old, 12-6A-Old, 14-7A-Old, 10-8A-Old, 17-9A-Old, 2-12A-Young, 4-13A-Young, 6-14A-Young, 8-15A-Young, 9-16A-Young, 3-17T-Young, 5-18T-Young, 7-19T-Young 
+[INFO] 2026-02-19 14:23:43.142494 | Review QC plots before proceeding. Flagged samples are NOT auto-removed. 
+[INFO] 2026-02-19 14:23:43.415468 | After filtering: 17832 genes 
+[INFO] 2026-02-19 14:23:43.41684 | Contrast: AD - WT 
+[INFO] 2026-02-19 14:23:44.730672 | Method: edgeR quasi-likelihood F-test 
+[INFO] 2026-02-19 14:23:44.76407 | DE complete: 17832 genes tested 
+[INFO] 2026-02-19 14:23:44.78434 | Significant: 4212 (up: 1541, down: 2671) 
+[INFO] 2026-02-19 14:23:44.819308 | Exported: GSE159699_de_all.rda 
+[INFO] 2026-02-19 14:23:44.85715 | Exported: GSE159699_de_all.csv 
+[INFO] 2026-02-19 14:23:44.859967 | Exported: GSE159699_de_up.rda 
+[INFO] 2026-02-19 14:23:44.863853 | Exported: GSE159699_de_up.csv 
+[INFO] 2026-02-19 14:23:44.869072 | Exported: GSE159699_de_down.rda 
+[INFO] 2026-02-19 14:23:44.875183 | Exported: GSE159699_de_down.csv 
+[INFO] 2026-02-19 14:23:44.876832 | Exported: GSE159699_de_up_top1000.rda 
+[INFO] 2026-02-19 14:23:44.879106 | Exported: GSE159699_de_up_top1000.csv 
+[INFO] 2026-02-19 14:23:44.879442 | Exported: GSE159699_expr_matrix.rda 
+[INFO] 2026-02-19 14:23:44.879627 | Exported: GSE159699_expr_matrix.csv 
+[INFO] 2026-02-19 14:23:45.071396 | Exported DGE object: GSE159699_dge.rda 
+[INFO] 2026-02-19 14:23:45.093864 | Exported: GSE159699_gene_id_map.rda 
+[INFO] 2026-02-19 14:23:45.10418 | Exported: GSE159699_gene_id_map.csv 
+[INFO] 2026-02-19 14:23:45.104671 | Exported run parameters to logs/ 
+[INFO] 2026-02-19 14:23:45.104744 | ========== Pipeline COMPLETE ========== 
+[INFO] 2026-02-19 14:23:45.104805 | Results in: results/ 
+[INFO] 2026-02-19 14:23:45.104865 | Figures in: figures/ 

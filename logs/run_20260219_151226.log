@@ -1,0 +1,11 @@
+[INFO] 2026-02-19 15:12:26.028939 | Session info snapshot: 
+[INFO] 2026-02-19 15:12:26.056662 | Config loaded from: config.yaml 
+[INFO] 2026-02-19 15:12:26.056831 | GEO ID: GSE64810 
+[INFO] 2026-02-19 15:12:26.056906 | Seed: 42 
+[INFO] 2026-02-19 15:12:26.056971 | ========== Pipeline START ========== 
+[INFO] 2026-02-19 15:12:26.078665 | Count matrix found (checkpoint hit), skipping download. 
+[INFO] 2026-02-19 15:12:26.477358 | Count matrix loaded: 28087 genes x 69 samples 
+[INFO] 2026-02-19 15:12:26.851875 | pData extracted: 69 samples, 65 fields 
+[INFO] 2026-02-19 15:12:26.864503 | Alignment strategy 2a: exact match on pData column 'title'. 
+[INFO] 2026-02-19 15:12:26.864695 | Alignment check — first 3 samples: count=[C_0002, C_0003, C_0004], pdata=[GSM1580869, GSM1580870, GSM1580871] 
+[WARN] 2026-02-19 15:12:26.874647 | Ambiguous group field: matched 3 columns (characteristics_ch1.1, characteristics_ch1.10, characteristics_ch1.11). Skipping. 

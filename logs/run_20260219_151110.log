@@ -1,0 +1,11 @@
+[INFO] 2026-02-19 15:11:10.28125 | Session info snapshot: 
+[INFO] 2026-02-19 15:11:10.314316 | Config loaded from: config.yaml 
+[INFO] 2026-02-19 15:11:10.314504 | GEO ID: GSE64810 
+[INFO] 2026-02-19 15:11:10.314613 | Seed: 42 
+[INFO] 2026-02-19 15:11:10.314693 | ========== Pipeline START ========== 
+[INFO] 2026-02-19 15:11:10.331285 | Count matrix found (checkpoint hit), skipping download. 
+[INFO] 2026-02-19 15:11:11.215211 | Count matrix loaded: 28087 genes x 69 samples 
+[INFO] 2026-02-19 15:11:11.215502 | pData checkpoint found, loading cached version. 
+[ERROR] 2026-02-19 15:11:11.236123 | ERROR: Cannot align count matrix to pData. Sample IDs do not match. 
+[ERROR] 2026-02-19 15:11:11.236342 |   Count cols (first 5): C_0002, C_0003, C_0004, C_0005, C_0006 
+[ERROR] 2026-02-19 15:11:11.236537 |   pData rows (first 5): GSM4837825, GSM4837824, GSM4837828, GSM4837827, GSM4837831 

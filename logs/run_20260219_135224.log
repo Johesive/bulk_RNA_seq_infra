@@ -1,0 +1,9 @@
+[INFO] 2026-02-19 13:52:24.585669 | Session info snapshot: 
+[INFO] 2026-02-19 13:52:24.612416 | Config loaded from: config.yaml 
+[INFO] 2026-02-19 13:52:24.612606 | GEO ID: GSE159699 
+[INFO] 2026-02-19 13:52:24.612696 | Seed: 42 
+[INFO] 2026-02-19 13:52:24.612777 | ========== Pipeline START ========== 
+[INFO] 2026-02-19 13:52:24.626394 | Count matrix found (checkpoint hit), skipping download. 
+[INFO] 2026-02-19 13:52:24.702085 | Count matrix loaded: 27130 genes x 30 samples 
+[INFO] 2026-02-19 13:52:30.935428 | pData extracted: 30 samples, 38 fields 
+[WARN] 2026-02-19 13:52:30.944671 | Group field 'disease state:ch1' not found in pData. 

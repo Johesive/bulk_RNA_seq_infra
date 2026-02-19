@@ -1,0 +1,13 @@
+timestamp: 1.7714837e+09
+geo_id: GSE159699
+de_method: edgeR_QLF
+norm_method: TMM
+contrast: AD - WT
+fdr_cutoff: 0.5
+logfc_cutoff: 0
+n_samples: 30
+n_genes_input: 27130
+n_genes_tested: 17832
+n_sig: 10217
+r_version: R version 4.5.1 (2025-06-13)
+seed: 42
